@@ -1,0 +1,169 @@
+<?php include_once("../include/inc_Head.php"); ?>
+</head>
+<style type="text/css">
+    #products .section02.inquiry .wrap {
+    background-color: #fafafa;
+    padding: 60px 120px;
+}
+
+#products .section02.inquiry .wrap h1 {
+    text-align: center;
+    font-size: 36px;
+}
+
+#products .section02.inquiry .wrap p {
+    font-size: 16px;
+}
+
+#products .section02.inquiry .wrap p span {
+    font-size: 14px;
+}
+
+#products .section02.inquiry .wrap .form {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 50px;
+    width: 100%;
+    margin-top: 50px;
+}
+
+#products .section02.inquiry .wrap .form .inner {
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+}
+
+#products .section02.inquiry .wrap .form .inner label {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+#products .section02.inquiry .wrap .form .inner input, select {
+    height: 40px;
+    font-size: 14px;
+    padding: 5px;
+}
+
+#products .section02.inquiry .wrap .form .inner.message {
+    width: 100%;
+}
+
+#products .section02.inquiry .wrap .form .submit {
+    min-width: 200px;
+    padding: 15px 30px;
+    background: #0b109f;
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+    margin: 0 auto;
+}
+
+@media (max-width: 1023px) {
+    #products .section02.inquiry .wrap {
+        padding: 60px;
+    }
+
+    #products .section02.inquiry .wrap .form {
+        flex-direction: column;
+    }
+
+    #products .section02.inquiry .wrap .form .inner {
+        width: 100%;
+    }
+}
+</style>
+<body>
+    <div class="wrap sub" id="products">
+        <?php include_once("./menu.php"); ?>
+        <?php include_once("./inc_Top.php"); ?>
+        <div class="container">
+            <div class="sub_banner contact">
+                <h1>Contact Us</h1>
+            </div>
+            <div class="sub_nav">
+                <ul>
+                    <div class="bar"></div>
+                    <li>
+                        <a href="contactus.html">Contact Us</a><span></span>
+                        <div class="sub_lnb">
+                            <a href="about.html">About</a>
+                            <a href="products.html">Our Products</a>
+                            <a href="../orotada/bbs/board.php?bo_table=news">News & Event</a>
+                            <a href="">Blog</a>
+                        </div>
+                    </li>
+                    <div class="bar"></div>
+                    <!-- <li>
+                        <a href="contactus.html">Contact Us</a><span></span>
+                        <div class="sub_lnb">
+                            <a href="location.html">Location</a>
+                        </div>
+                    </li>
+                    <div class="bar"></div> -->
+                </ul>
+            </div>
+            <div class="section01 contact">
+                <div class="text_area">
+                    <h1>Contact Us</h1>
+                    <!-- <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1582.1033482452858!2d126.96515373892777!3d37.5266245930122!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357ca3229f4828dd%3A0x233b0e9ecd8d9f1e!2z7IS87Yq465-07YyM7YGs7YOA7JuM!5e0!3m2!1sko!2skr!4v1730966315901!5m2!1sko!2skr" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe> -->
+                    <div class="inner">
+                        <img src="/img/orotada_map.png">
+                        <div class="hq">
+                            <h2>Corporate Headquarters</h2>
+                            <div class="info">
+                                <p><b>ADDRESS</b>Unit 609, Tower-Dong, Central Park Tower 17, Seobinggo-ro, Yongsan-gu, Seoul, Republic of Korea, 04387</p>
+                                <p><b>PHONE</b>+82 10 3035 0258</p>
+                                <p><b>EMAIL</b>alexseo@orotadacorp.com</p>
+                            </div>
+                            <p>To view our other locations, <a href="location.html">click here.</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section02 inquiry">
+                <div class="wrap">
+                    <h1>Let's Connect</h1>
+                    <p>To send us a message, please complete the form below.<br><br>
+                        <sapn>* Required</sapn>
+                    </p>
+                    <div class="form">
+                        <div class="inner">
+                            <label for="fullname">FULL NAME *</label>
+                            <input type="text" id="name" name="fullname">
+                        </div>
+                        <div class="inner">
+                            <label for="message">MESSAGE TYPE</label>
+                            <select id="message" name="message">
+                                <option value="messagetype">Message Type</option>
+                                <option value="generalinquiry">General Inquiry</option>
+                                <option value="requestsample">Request Sample</option>
+                                <option value="requestquote">Request Quote</option>
+                            </select>
+                        </div>
+                        <div class="inner">
+                            <label for="jobtitle">JOB TITLE</label>
+                            <input type="text" id="job" name="jobtitle">
+                        </div>
+                        <div class="inner">
+                            <label for="company">COMPANY *</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+                        <div class="inner">
+                            <label for="phonenumber">PHONE NUMBER *</label>
+                            <input type="text" id="phone" name="phonenumber">
+                        </div>
+                        <div class="inner">
+                            <label for="email">EMAIL *</label>
+                            <input type="text" id="email" name="email">
+                        </div>
+                        <div class="inner message">
+                            <label for="message">MESSAGE</label>
+                            <input type="text" id="message" name="message">
+                        </div>
+                        <input type="submit" value="Submit" class="submit">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <?php include_once("../include/inc_Tail.php"); ?>
